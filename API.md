@@ -1,0 +1,1 @@
+Snoopy provides API to integrate it with other third party apps.
