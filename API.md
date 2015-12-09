@@ -1,4 +1,3 @@
-# API
 Snoopy also provides API to integrate it with other third party applications.
 
 ### SnoopyBehavioralScoring.getVisitorsScores ()
