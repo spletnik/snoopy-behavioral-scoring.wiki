@@ -37,5 +37,10 @@ Loops trough all visitors and returns their email addresses found in custom_5 fi
 Same as [SnoopyBehavioralScoring.matchVisitorsEmail ()](#snoopybehavioralscoringmatchvisitorsemail-), but this time emails are stored in custom_1 field.
 
 ### SnoopyBehavioralScoring.findHeatStatus (idvisitor)
-**SnoopyBehavioralScoring.storeHeatStatuses ()**
-**SnoopyBehavioralScoring.heatStatus (idvisitor)**
+Finds and returns heat status. Status is not stored anywhere and it is calculated from previous scores.
+
+### SnoopyBehavioralScoring.storeHeatStatuses ()
+Recalculate and stores heat statuses for each visitor.
+
+### SnoopyBehavioralScoring.heatStatus (idvisitor)
+Returns already stored heat status from database.
