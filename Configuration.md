@@ -1,4 +1,3 @@
-#Configuration
 ## Required
 Before Snoopy starts scoring visitors you first have to tweak some configuration to match your needs.
 
